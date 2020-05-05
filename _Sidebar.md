@@ -1,3 +1,0 @@
-Rum
-Slivovice
-Whiskey
